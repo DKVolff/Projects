@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - PickupBlock
+  - EnemyTurnAround
+  - Enviroment
+  - Terrain
+  - Hitbox
+  - Water
+  - Hitbox2
+  - EnemyShot
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Throwable
+  - Water
+  - UI
+  - Player
+  - Enemy
+  - Particles
+  - Ground
+  - Upgrades
+  - EnemyGround
+  - EnemyProjectile
+  - Checks
+  - PlayerAttack
+  - SpecialGround
+  - FallingGround
+  - OneWayGround
+  - EnemyTurnAround
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Player Checks
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: WaterfallThinLeftBottom 1
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 1816334028, guid: 6d5da0124032ef74498cfd797b5dcb43, type: 3}
+  - {fileID: -141122355, guid: 53b7a6e55a64d8d47b4b4acc7b93ec40, type: 3}
+  - {fileID: 2067228072, guid: a612e1eab11cbeb44a13e7ccc5da7c03, type: 3}
+  - {fileID: 731773423, guid: 8ef7e1d9d6d137e4d919ca16edc7cdda, type: 3}
+  m_MinSpeed: 10
+  m_MaxSpeed: 10
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0

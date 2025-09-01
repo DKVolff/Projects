@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 9003cc90882bdb5408fcf8a8f1d41677
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Kemco Pixel
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: ec405ceb4c36c4848b4b35f8bb11e03c, type: 3}
+  - {fileID: 12800000, guid: 6f8763db8264f044c95f44425e303838, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

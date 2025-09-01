@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7254917501460598174
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7254917501460598175}
+  - component: {fileID: 7254917501460598172}
+  m_Layer: 0
+  m_Name: UpgradeGenerator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7254917501460598175
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7254917501460598174}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 9.599999, y: 3.84, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7254917501460598172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7254917501460598174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b4bf0582a0df62747b73bad71e6a0ec0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dash: {fileID: 8779153306755827851, guid: 67cad471ac9f598449ffd26c9d04e897, type: 3}
+  star: {fileID: 7307665186885180600, guid: dff5f7a583ba9f142a27f9d31d0136c6, type: 3}
+  rock: {fileID: 5431122032290811383, guid: 4494d5397aaab764b9da82c107d74059, type: 3}
+  gloves: {fileID: 6656462835692337503, guid: 404d93195fba8ac499478ab8407be2af, type: 3}
+  gloves2: {fileID: 6656462835692337503, guid: e9cc969ae09fdff458587c309e9fe0db, type: 3}
+  sword1: {fileID: 7823163828135200376, guid: 66a40fb17675a8a4ba676e7eea271cff, type: 3}
+  sword2: {fileID: 8565475173237845506, guid: 0276c4d336b198a499eb458917f276ab, type: 3}
+  sword3: {fileID: 8976458235386519588, guid: dcf83fcc6caae62409205b287b17afb3, type: 3}
+  bubble: {fileID: 1634517936030535382, guid: 0ef513e3f6c53494c9327807c206f932, type: 3}
+  feather1: {fileID: 2780301866089076284, guid: 46c1e08d358fbbb4ebbec34cde1953de, type: 3}
+  feather2: {fileID: 5242604126647843153, guid: bc9157c050773e94f99efd9d53f1ac36, type: 3}
+  heart: {fileID: 8408444880068319863, guid: f1646ae2016d96e44b9d4357cee3ba8d, type: 3}
+  damage: {fileID: 8408444880068319863, guid: 97f0ddbc5d6ecde4a8bd7921f0feece8, type: 3}
+  defense: {fileID: 8408444880068319863, guid: f530f9138330284409d1f87410d6b126, type: 3}
+  allPossibleUpgrades: []
+  randomUpgrade: 0

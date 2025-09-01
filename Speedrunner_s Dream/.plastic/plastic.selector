@@ -1,0 +1,4 @@
+repository "Speedrunner_s Dream@Gaming_Bear@cloud"
+  path "/"
+    br "/main"
+    co "/main"
