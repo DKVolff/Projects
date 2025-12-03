@@ -88777,7 +88777,7 @@ Tilemap:
       - {fileID: 1484942008, guid: d02bdba7fa87a1243878cf38680db42b, type: 3}
       - {fileID: -1739903437, guid: c4d55ae0e1c9ef041b878c4610027161, type: 3}
       - {fileID: -841575470, guid: f54bfee615fe1784884803d6dacba1d5, type: 3}
-      m_AnimationSpeed: 10.000001
+      m_AnimationSpeed: 10
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: -6, y: -5, z: 0}
@@ -89027,7 +89027,7 @@ Tilemap:
       - {fileID: 21300000, guid: 0dbeb9d55b7f0b94a95edca010e78a96, type: 3}
       - {fileID: 21300000, guid: aa1c33fb33f198b4a938dfcae23d9550, type: 3}
       - {fileID: 21300000, guid: ad7ecadf6c6a23443be2a6b9f45b0e64, type: 3}
-      m_AnimationSpeed: 10.000001
+      m_AnimationSpeed: 10
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: 5, y: -2, z: 0}
@@ -89207,7 +89207,7 @@ Tilemap:
       - {fileID: -344094316, guid: d02bdba7fa87a1243878cf38680db42b, type: 3}
       - {fileID: -385585309, guid: c4d55ae0e1c9ef041b878c4610027161, type: 3}
       - {fileID: -566008590, guid: f54bfee615fe1784884803d6dacba1d5, type: 3}
-      m_AnimationSpeed: 10.000001
+      m_AnimationSpeed: 10
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: -5, y: 1, z: 0}
@@ -89637,7 +89637,7 @@ Tilemap:
       - {fileID: -1462266656, guid: d02bdba7fa87a1243878cf38680db42b, type: 3}
       - {fileID: 493321801, guid: c4d55ae0e1c9ef041b878c4610027161, type: 3}
       - {fileID: 484938228, guid: f54bfee615fe1784884803d6dacba1d5, type: 3}
-      m_AnimationSpeed: 10
+      m_AnimationSpeed: 10.000001
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: -4, y: 7, z: 0}
@@ -89667,7 +89667,7 @@ Tilemap:
       - {fileID: -344094316, guid: d02bdba7fa87a1243878cf38680db42b, type: 3}
       - {fileID: -385585309, guid: c4d55ae0e1c9ef041b878c4610027161, type: 3}
       - {fileID: -566008590, guid: f54bfee615fe1784884803d6dacba1d5, type: 3}
-      m_AnimationSpeed: 10.000001
+      m_AnimationSpeed: 10
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: 6, y: 7, z: 0}
@@ -89757,7 +89757,7 @@ Tilemap:
       - {fileID: 1484942008, guid: d02bdba7fa87a1243878cf38680db42b, type: 3}
       - {fileID: -1739903437, guid: c4d55ae0e1c9ef041b878c4610027161, type: 3}
       - {fileID: -841575470, guid: f54bfee615fe1784884803d6dacba1d5, type: 3}
-      m_AnimationSpeed: 10.000001
+      m_AnimationSpeed: 10
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: 3, y: 9, z: 0}
@@ -187601,7 +187601,7 @@ Tilemap:
       - {fileID: 21300000, guid: e94ab88ae1794014bb880fa296edb603, type: 3}
       - {fileID: 21300000, guid: 734c628cb76a34e439314ac074285df1, type: 3}
       - {fileID: 21300000, guid: bae529f27bd467d4fb9896267c864e94, type: 3}
-      m_AnimationSpeed: 6
+      m_AnimationSpeed: 6.0000005
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: 8, y: -8, z: 0}
@@ -187613,7 +187613,7 @@ Tilemap:
       - {fileID: 21300000, guid: e94ab88ae1794014bb880fa296edb603, type: 3}
       - {fileID: 21300000, guid: 734c628cb76a34e439314ac074285df1, type: 3}
       - {fileID: 21300000, guid: bae529f27bd467d4fb9896267c864e94, type: 3}
-      m_AnimationSpeed: 6
+      m_AnimationSpeed: 6.0000005
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: 9, y: -8, z: 0}
@@ -187625,7 +187625,7 @@ Tilemap:
       - {fileID: 21300000, guid: e94ab88ae1794014bb880fa296edb603, type: 3}
       - {fileID: 21300000, guid: 734c628cb76a34e439314ac074285df1, type: 3}
       - {fileID: 21300000, guid: bae529f27bd467d4fb9896267c864e94, type: 3}
-      m_AnimationSpeed: 6
+      m_AnimationSpeed: 6.0000005
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: 10, y: -8, z: 0}
@@ -187637,7 +187637,7 @@ Tilemap:
       - {fileID: 21300000, guid: e94ab88ae1794014bb880fa296edb603, type: 3}
       - {fileID: 21300000, guid: 734c628cb76a34e439314ac074285df1, type: 3}
       - {fileID: 21300000, guid: bae529f27bd467d4fb9896267c864e94, type: 3}
-      m_AnimationSpeed: 6.0000005
+      m_AnimationSpeed: 6
       m_AnimationTimeOffset: 0
       m_IsLooping: 1
   - first: {x: 11, y: -8, z: 0}
@@ -202834,7 +202834,7 @@ CompositeCollider2D:
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
-  m_GeometryType: 0
+  m_GeometryType: 1
   m_GenerationType: 0
   m_EdgeRadius: 0
   m_ColliderPaths:
